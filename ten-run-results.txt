@@ -1,0 +1,30 @@
+Task 3: Thread-Safe Telemetry Hub
+
+One-thread baseline:
+11617
+
+Six-thread unsafe version (plain int counter), 10 runs:
+Run 1: 11584
+Run 2: 11586
+Run 3: 11527
+Run 4: 11605
+Run 5: 11604
+Run 6: 11612
+Run 7: 11612
+Run 8: 11562
+Run 9: 11594
+Run 10: 11576
+
+Six-thread repaired version (AtomicInteger), 10 runs:
+Run 1: 11617
+Run 2: 11617
+Run 3: 11617
+Run 4: 11617
+Run 5: 11617
+Run 6: 11617
+Run 7: 11617
+Run 8: 11617
+Run 9: 11617
+Run 10: 11617
+
+Expected total data rows: 11617
